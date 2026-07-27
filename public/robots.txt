@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+Allow: /projects
+Allow: /project/*
+Allow: /developer/*
+Allow: /resale
+Allow: /resale/*
+Allow: /primary
+Allow: /about
+Allow: /contact
+
+# Disallow admin and auth pages
+Disallow: /admin/
+Disallow: /admin/*
+Disallow: /add-listing
+Disallow: /inquiry
+
+# Sitemaps
+Sitemap: https://creativerealestateltd.com/sitemap.xml
+
+# Crawl settings
+Crawl-delay: 0.5
+
+# User-agent specific
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0.2
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0.5

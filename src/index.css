@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+  }
+
+  html[lang="ar"] body {
+    font-family: 'Cairo', 'Tajawal', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    letter-spacing: 0;
+  }
+
+  html[dir="rtl"] {
+    text-align: right;
+  }
+
+  html[dir="rtl"] * {
+    direction: rtl;
+  }
+
+  html[dir="rtl"] input,
+  html[dir="rtl"] textarea,
+  html[dir="rtl"] select {
+    text-align: right;
+  }
+
+  html[dir="rtl"] .number-input {
+    direction: ltr;
+    text-align: left;
+  }
+
+  html[dir="rtl"] table {
+    direction: rtl;
+  }
+
+  html[dir="rtl"] th,
+  html[dir="rtl"] td {
+    text-align: right;
+  }
+
+  html[dir="rtl"] button {
+    direction: rtl;
+  }
+
+  html[dir="rtl"] .flex-row-reverse {
+    flex-direction: row-reverse;
+  }
+
+  html[dir="rtl"] .lucide {
+    transform: scaleX(-1);
+  }
+
+  html[dir="rtl"] .no-flip {
+    transform: none !important;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .rtl-mirror {
+    transform: scaleX(-1);
+  }
+
+  [dir="rtl"] .rtl-mirror {
+    transform: scaleX(1);
+  }
+
+  .rtl-space-reverse {
+    direction: ltr;
+  }
+
+  [dir="rtl"] .rtl-space-reverse {
+    direction: rtl;
+  }
+}
+
+/* Swiper Carousel Styles */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #1B75BB !important;
+  background: white;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 20px !important;
+  font-weight: bold;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: #1B75BB;
+  color: white !important;
+  transform: scale(1.1);
+}
+
+.swiper-pagination-bullet {
+  background: #1B75BB !important;
+  opacity: 0.5;
+  width: 10px;
+  height: 10px;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+  width: 24px;
+  border-radius: 6px;
+}
+
+/* Carousel specific styling */
+.developers-swiper .swiper-button-next,
+.developers-swiper .swiper-button-prev {
+  color: #1B75BB !important;
+}
+
+.resale-swiper .swiper-button-next,
+.resale-swiper .swiper-button-prev {
+  color: #C69C6D !important;
+}
+
+.resale-swiper .swiper-pagination-bullet {
+  background: #C69C6D !important;
+}
+
+.resale-swiper .swiper-button-next:hover,
+.resale-swiper .swiper-button-prev:hover {
+  background: #C69C6D;
+  color: white !important;
+}
+
+.projects-swiper .swiper-button-next,
+.projects-swiper .swiper-button-prev {
+  color: #1B75BB !important;
+}
+
+.projects-swiper .swiper-pagination-bullet {
+  background: #1B75BB !important;
+}
+
+@media (max-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: 16px !important;
+  }
+}
